@@ -1,10 +1,10 @@
-Community Library Website
+Jimma Community Library Website
 
 1. Chosen Organisation
 
-Community Library
+Jimma Community Library
 
-A community library is an organisation that provides books, educational resources, and learning opportunities for people in the community.
+A Jimma community library is an organisation that provides books, educational resources, and learning opportunities for people in the community.
 
 2. Target Visitors
 
@@ -20,7 +20,7 @@ The website is designed for:
 1. index.html – Home Page
 
 - Welcome message.
-- Introduction to the community library.
+- Introduction to theJimma  community library.
 - Featured books and services.
 - Navigation links to other pages.
 
@@ -49,12 +49,3 @@ The website is designed for:
 4. Project Goal
 
 The goal is to create a simple, user-friendly website that helps community members learn about the library, explore its services, check schedules, and register as members.
-          The Answer for the question asked
-          1.Tag is used as open and closing of html element
-          2.void elements I used:<b>,<hr>,<img> and <meta>Void elements have no closing tags because they cannot contain other HTML elements or content. They perform their function on their own.
-          3.rel="noopener" protects your website from reverse tabnabbing.
-         4.The Elements panel shows the live DOM, which may differ from your original HTML because:
-JavaScript can modify elements.
-The browser automatically corrects some HTML errors.
-Elements can be added or removed dynamically.
-
