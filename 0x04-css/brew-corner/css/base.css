@@ -1,0 +1,36 @@
+* {
+  box-sizing:border-box;
+}
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  margin:0 auto;
+  background-color:#a4c0ce76;
+}
+#welcome {
+  font-size:1.5rem;
+  font-weight:100;
+  margin:5px;
+}
+.site-nav {
+  margin-block: 20px;
+}
+.nav-link {
+display:inline-block; 
+padding:10px;
+}
+
+.menu-card {
+  background-color:white;
+  margin:20px;
+  padding-inline:10px;
+  padding-block:5px;
+  border:2px solid green;
+}
+.menu-card p {
+  font-size:0.9rem;
+  font-weight:400;
+  color:green;
+}
+p {
+  color:orange;
+}
