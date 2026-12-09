@@ -1,0 +1,32 @@
+.menu-card {
+  border-radius:20px;
+  box-shadow:0 5px 10px rgb(0, 116, 123,0.8);
+  background-color:hwb(180 48% 51%);
+  border:2px solid rgb(2, 44, 48);
+  margin:5px;
+  }
+.menu-card h2 {
+  font-size:1.7rem;
+}
+.nav-link {
+  padding:1.5em;
+}
+.hero {
+        height:200px;
+        background-image:url("https://picsum.photos/600/300");
+        background-size:cover;
+        background-position:center;
+}
+.avatar {
+         width:80px;
+          height:80px;
+          background-color:green;
+          border-radius:50%;
+}
+.specials {
+          height:120px;
+          border:2px solid blue;
+          overflow:auto;
+         margin-block:10px;
+}
+
