@@ -1,0 +1,18 @@
+:root {
+    /* Colors */
+    --color-primary: blue;
+    --color-accent: #3b82f6;
+    --color-text: green;
+    --color-bg: #a4c0ce76;
+    --color-surface: white;
+    --color-border: green;
+
+    /* Spacing */
+    --space-xs: 5px;
+    --space-sm: 10px;
+    --space-md: 20px;
+    --space-lg: 30px;
+
+    /* Border radius */
+    --radius-md: 20px;
+}
