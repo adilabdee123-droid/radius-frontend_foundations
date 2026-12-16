@@ -1,0 +1,2 @@
+- **Why the card needs `position: relative` for the badge:** It gives a `position: absolute` badge a positioning context anchored to the card instead of the viewport or a higher ancestor.
+- **Why the `required` attribute is still needed next to the `::after` asterisk:** A `::after` asterisk is purely visual, whereas the `required` attribute enforces browser validation and exposes the field as required to assistive tech.
