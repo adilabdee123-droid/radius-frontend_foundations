@@ -1,11 +1,21 @@
+
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevMeet - Developer Conference</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
   </head>
+
   <body>
     <div class="page">
 
@@ -19,6 +29,10 @@
 
       <main class="page__main">
 
+        <section class="hero">
+          <h1 class="hero__title">Welcome to DevMeet</h1>
+        </section>
+
         <section id="about">
           <h2>About DevMeet</h2>
           <p>
@@ -31,62 +45,72 @@
         <section id="speakers">
           <h2>Our Speakers</h2>
 
-          <article class="card">
-            <h3 class="card__title">Software Engineer</h3>
-            <p>Sharing knowledge about modern software development.</p>
-          </article>
+          <div class="cards">
 
-          <article class="card">
-            <h3 class="card__title">Web Developer</h3>
-            <p>Discussing frontend and backend web technologies.</p>
-          </article>
+            <article class="card card--featured">
+              <div class="card__avatar"></div>
+              <span class="card__badge">Keynote</span>
+              <h3 class="card__title">Software Engineer</h3>
+              <p>Sharing knowledge about modern software development.</p>
+            </article>
 
-          <article class="card">
-            <h3 class="card__title">UI/UX Designer</h3>
-            <p>Exploring user interface and user experience design.</p>
-          </article>
+            <article class="card">
+              <div class="card__avatar"></div>
+              <h3 class="card__title">Web Developer</h3>
+              <p>Discussing frontend and backend web technologies.</p>
+            </article>
 
-          <article class="card">
-            <h3 class="card__title">Technology Expert</h3>
-            <p>Discussing the future of technology and innovation.</p>
-          </article>
+            <article class="card">
+              <div class="card__avatar"></div>
+              <h3 class="card__title">UI/UX Designer</h3>
+              <p>Exploring user interface and user experience design.</p>
+            </article>
 
+            <article class="card">
+              <div class="card__avatar"></div>
+              <h3 class="card__title">Technology Expert</h3>
+              <p>Discussing the future of technology and innovation.</p>
+            </article>
+
+          </div>
         </section>
 
         <section id="schedule">
           <h2>Event Schedule</h2>
 
-          <table class="schedule">
-            <caption>DevMeet Conference Schedule</caption>
+          <div class="schedule-wrap">
+            <table class="schedule">
+              <caption>DevMeet Conference Schedule</caption>
 
-            <thead>
-              <tr>
-                <th scope="col">Time</th>
-                <th scope="col">Session</th>
-                <th scope="col">Activity</th>
-              </tr>
-            </thead>
+              <thead>
+                <tr>
+                  <th scope="col">Time</th>
+                  <th scope="col">Session</th>
+                  <th scope="col">Activity</th>
+                </tr>
+              </thead>
 
-            <tbody>
-              <tr>
-                <td>09:00 AM</td>
-                <td>Opening</td>
-                <td>Welcome and Introduction</td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>09:00 AM</td>
+                  <td>Opening</td>
+                  <td>Welcome and Introduction</td>
+                </tr>
 
-              <tr>
-                <td>10:00 AM</td>
-                <td>Web Development</td>
-                <td>Frontend and Backend Discussion</td>
-              </tr>
+                <tr>
+                  <td>10:00 AM</td>
+                  <td>Web Development</td>
+                  <td>Frontend and Backend Discussion</td>
+                </tr>
 
-              <tr>
-                <td>11:00 AM</td>
-                <td>Technology</td>
-                <td>Future of Software Development</td>
-              </tr>
-            </tbody>
-          </table>
+                <tr>
+                  <td>11:00 AM</td>
+                  <td>Technology</td>
+                  <td>Future of Software Development</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
 
       </main>
